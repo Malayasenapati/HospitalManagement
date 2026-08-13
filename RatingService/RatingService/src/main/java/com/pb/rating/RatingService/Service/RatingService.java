@@ -9,7 +9,9 @@ import org.springframework.stereotype.Service;
 import com.pb.rating.RatingService.Entity.Rating;
 import com.pb.rating.RatingService.Repository.RatingRepository;
 
+import lombok.extern.slf4j.Slf4j;
 
+@Slf4j
 @Service
 public class RatingService {
 
@@ -17,6 +19,7 @@ public class RatingService {
     private RatingRepository repository;
 
     public Rating saveRating(Rating rating) {
+    	
         return repository.save(rating);
     }
 

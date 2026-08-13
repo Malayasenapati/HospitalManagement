@@ -15,5 +15,9 @@ public class Rating {
     private Long ratingId;
 
     private Long hotelId;
+    
+    private String feedback;
+    
+    private Long userId;
 
 }
