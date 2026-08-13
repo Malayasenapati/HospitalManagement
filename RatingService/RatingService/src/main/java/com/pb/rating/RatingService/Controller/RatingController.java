@@ -6,6 +6,7 @@ import java.util.List;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 
+import com.pb.rating.RatingService.DTO.RatingDTO;
 import com.pb.rating.RatingService.Entity.Rating;
 import com.pb.rating.RatingService.Service.RatingService;
 
@@ -18,7 +19,7 @@ public class RatingController {
     private RatingService service;
 
     @PostMapping
-    public Rating saveRating(@RequestBody Rating rating) {
+    public Rating saveRating(@RequestBody RatingDTO rating) {
         return service.saveRating(rating);
     }
 

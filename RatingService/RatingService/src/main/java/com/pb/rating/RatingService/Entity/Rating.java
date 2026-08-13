@@ -13,7 +13,11 @@ public class Rating {
 
     @Id
     private Long ratingId;
-
+    
+    private String feedback;
+    
+    private Long userid;
+    
     private Long hotelId;
 
 }

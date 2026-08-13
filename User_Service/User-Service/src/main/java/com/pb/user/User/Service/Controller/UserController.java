@@ -7,6 +7,7 @@ import java.util.List;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 
+import com.pb.user.User.Service.DTO.RatingDTO;
 import com.pb.user.User.Service.Entity.User;
 import com.pb.user.User.Service.Service.UserService;
 
@@ -43,6 +44,10 @@ public class UserController {
     @DeleteMapping("/{id}")
     public String deleteUser(@PathVariable Long id) {
         return service.deleteUser(id);
+    }
+    @PostMapping("/ratings")
+    public RatingDTO saveRating(@RequestBody RatingDTO rating) {
+    	return service.saveRating(rating);
     }
 
 }
