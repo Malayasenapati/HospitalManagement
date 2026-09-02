@@ -39,6 +39,7 @@ public class HotelController {
         return service.updateHotel(hotelId, hotel);
     }
 
+    
     @DeleteMapping("/{hotelId}")
     public String deleteHotel(@PathVariable Long hotelId) {
         return service.deleteHotel(hotelId);
